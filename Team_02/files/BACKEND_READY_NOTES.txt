@@ -1,0 +1,53 @@
+Gusteau Restaurant - Frontend Backend Ready Version
+
+This version was prepared to connect with a Node.js + Express + MongoDB backend.
+
+API base URL:
+  js/shared.js
+  const API_BASE_URL = 'http://localhost:5000/api';
+
+Expected backend routes:
+
+Auth:
+  POST /api/auth/signup
+  POST /api/auth/login
+  GET  /api/auth/me
+  POST /api/auth/logout
+
+Products:
+  GET    /api/products
+  GET    /api/products/:id
+  POST   /api/products          admin only
+  PUT    /api/products/:id      admin only
+  DELETE /api/products/:id      admin only
+
+Orders:
+  POST   /api/orders            logged in user
+  GET    /api/orders/my-orders  logged in user
+  GET    /api/orders            admin only
+  DELETE /api/orders/:id        admin only
+
+Reservations:
+  POST   /api/reservations            logged in user
+  GET    /api/reservations/my-reservations
+  GET    /api/reservations            admin only
+  PUT    /api/reservations/:id
+  DELETE /api/reservations/:id        admin only
+
+Users:
+  GET /api/users admin only, used for dashboard count.
+
+LocalStorage usage now:
+  gusteau_token      JWT token only
+  gusteau_session    user display info only
+  gusteau_cart       temporary cart before checkout only
+  gusteau_favorites  frontend favorites only
+  gusteau_theme      theme preference only
+
+Important:
+  Products, users, orders, and reservations should be saved in MongoDB, not localStorage.
+  Orders should store a product snapshot: product id, name, price, image, quantity, and total.
+  This keeps old orders safe even if an admin later deletes a product.
+
+Image fix included:
+  Menu images now use assets/Food/*.jpeg instead of Food/1 without extension.

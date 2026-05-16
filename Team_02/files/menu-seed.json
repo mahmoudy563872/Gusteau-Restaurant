@@ -1,0 +1,10 @@
+[
+  { "name": "Ember Steak", "category": "Main", "price": 420, "rating": 4.9, "image": "assets/Food/1.jpeg", "description": "Grilled steak with dark sauce and roasted vegetables.", "tag": "Popular", "addedAt": "2026-04-25" },
+  { "name": "Velvet Pasta", "category": "Pasta", "price": 260, "rating": 4.7, "image": "assets/Food/2.jpeg", "description": "Creamy pasta with parmesan, herbs, and premium sauce.", "tag": "New", "addedAt": "2026-04-26" },
+  { "name": "Black Burger", "category": "Fast Food", "price": 230, "rating": 4.6, "image": "assets/Food/3.jpeg", "description": "Juicy beef burger with melted cheese and crispy fries.", "tag": "Popular", "addedAt": "2026-04-20" },
+  { "name": "Crimson Pizza", "category": "Pizza", "price": 310, "rating": 4.8, "image": "assets/Food/4.jpeg", "description": "Italian pizza with mozzarella, tomato sauce, and basil.", "tag": "Popular", "addedAt": "2026-04-21" },
+  { "name": "Royal Sushi", "category": "Seafood", "price": 360, "rating": 4.5, "image": "assets/Food/5.jpeg", "description": "Fresh sushi rolls with soy sauce and wasabi.", "tag": "New", "addedAt": "2026-04-27" },
+  { "name": "Dark Cherry Dessert", "category": "Dessert", "price": 180, "rating": 4.9, "image": "assets/Food/6.jpeg", "description": "Sweet dessert with cherry topping and soft cream.", "tag": "New", "addedAt": "2026-04-28" },
+  { "name": "Red Risotto", "category": "Main", "price": 300, "rating": 4.7, "image": "assets/Food/8.jpeg", "description": "Creamy risotto served with herbs and chef sauce.", "tag": "Chef Pick", "addedAt": "2026-04-24" },
+  { "name": "Fresh Garden Salad", "category": "Healthy", "price": 160, "rating": 4.4, "image": "assets/Food/9.jpeg", "description": "Fresh vegetables with light dressing and crunchy toppings.", "tag": "Fresh", "addedAt": "2026-04-19" }
+]

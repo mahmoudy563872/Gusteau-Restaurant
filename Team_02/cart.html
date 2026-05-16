@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | Gusteau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/cart.css">
+</head>
+<body data-page="cart">
+    <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Gusteau Logo" class="brand-logo">
+      <span class="brand-name"><span>Gus</span>teau</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open navigation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><span class="sr-only">Open navigation</span></button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+
+      <a href="reservation.html">Reservation</a>
+      <a href="about.html">About</a>
+      <a href="login.html" id="loginNav">Login | Sign Up</a>
+      <button class="logout-link hidden" id="logoutBtn">Logout</button>
+      <div class="nav-actions" aria-label="Quick actions">
+        <a href="cart.html" class="nav-icon-link cart-nav" aria-label="Cart">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6h15l-1.7 8.4a2 2 0 0 1-2 1.6H9.1a2 2 0 0 1-2-1.6L5.2 3H2"></path><circle cx="9" cy="20" r="1.6"></circle><circle cx="18" cy="20" r="1.6"></circle></svg>
+          <b id="cartBadge">0</b>
+        </a>
+        <button class="theme-btn icon-only nav-icon-link" id="themeToggle" aria-label="Toggle theme"></button>
+        <a href="favorites.html" class="nav-icon-link favorites-nav" aria-label="Favorites">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"></path></svg>
+          <span class="sr-only">Favorites</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <p class="eyebrow">Cart</p>
+      <h1>Your order.</h1>
+      <p>Update quantities, remove meals and place an order.</p>
+    </section>
+
+    <section class="cart-layout">
+      <div class="cart-list" id="cartList"></div>
+
+      <aside class="checkout-card">
+        <h2>Checkout</h2>
+
+        <div class="total-row">
+          <span>Subtotal</span>
+          <b id="subtotal">0 EGP</b>
+        </div>
+
+        <div class="total-row">
+          <span>Tax 14%</span>
+          <b id="tax">0 EGP</b>
+        </div>
+
+        <div class="total-row grand">
+          <span>Total</span>
+          <b id="total">0 EGP</b>
+        </div>
+
+        <input id="customerName" placeholder="Customer name">
+        <input id="customerAddress" placeholder="Address / table note">
+
+        <button class="primary-btn full" id="placeOrderBtn">Place Order</button>
+      </aside>
+    </section>
+  </main>
+
+    <!-- ===== RESTAURANT FOOTER ===== -->
+  <footer class="mousy-footer">
+    <div class="footer-container">
+      <!-- Brand Column -->
+      <div class="footer-col footer-brand-col">
+        <img src="assets/logo.png" alt="Gusteau Restaurant Logo" class="footer-logo">
+        <p class="footer-tagline">Fresh Taste, Modern Dining</p>
+        <p class="footer-desc">Delicious food made with love and passion. Experience the finest flavors crafted by our talented culinary team.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="reservation.html">Reservations</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Opening Hours -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Opening Hours</h4>
+        <ul class="footer-hours">
+          <li><span>Monday - Friday</span><span>10:00 AM - 11:00 PM</span></li>
+          <li><span>Saturday</span><span>9:00 AM - 12:00 AM</span></li>
+          <li><span>Sunday</span><span>11:00 AM - 10:00 PM</span></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact Us</h4>
+        <ul class="footer-contact">
+          <li>123 Culinary Street, Food City</li>
+          <li>+20 123 456 7890</li>
+          <li > <img src="assets/gmail.png"> hello@gusteau.com</li>
+        </ul>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Facebook"><img src="assets/facebook.png"> </a>
+          <a href="#" class="social-icon" aria-label="Instagram"><img src="assets/instagram (1).png"></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><img src="assets/twitter (1).png"></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 Gusteau Restaurant. All rights reserved.</p>
+      <p>Crafted by the Gusteau Team</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="js/api.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
